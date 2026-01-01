@@ -1,0 +1,1 @@
+Optional: add an avatar image (e.g. avatar.png) and update the hero avatar in assets/css/style.css or index.html.

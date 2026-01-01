@@ -1,0 +1,6 @@
+Fonts used (Google Fonts):
+- Poppins (headings)
+- Inter (body)
+- Fira Code (mono UI)
+
+All fonts are loaded via Google Fonts CDN in index.html.

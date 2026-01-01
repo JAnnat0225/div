@@ -1,0 +1,616 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>STACK.DEV — Digital Agency / Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+  <link href="assets/css/style.css" rel="stylesheet">
+</head>
+<body>
+   
+  <!-- Background overlay layers -->
+  <div class="bg-pattern" aria-hidden="true"></div>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark nav-glass sticky-top">
+    <div class="container">
+      <a class="navbar-brand brand" href="#home">STACK<span class="brand-dot">.</span>DEV</a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-lg-2">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#reviews">Reviews</a></li>
+          <li class="nav-item"><a class="nav-link" href="#blog">Blog</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+
+        <div class="d-flex gap-2 align-items-center">
+          <a class="btn btn-gradient btn-glow" href="#contact">Purchase</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header id="home" class="section hero">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6">
+          <div class="hero-badge">
+            <i class="bi bi-lightning-charge-fill"></i>
+            <span>Full-stack development • UI systems • Cloud-ready builds</span>
+          </div>
+
+          <h1 class="display-4 hero-title mt-3">
+            Building <span class="text-gradient">Digital</span><br>
+            <span class="text-gradient">Solutions</span> That Scale
+          </h1>
+
+          <p class="hero-subtitle mt-3">
+            I craft modern web apps with polished UI, clean code, and production-grade architecture.
+            From landing pages to full platforms — I ship fast, secure, and maintainable solutions.
+          </p>
+
+          <div class="d-flex flex-wrap gap-3 mt-4">
+            <a class="btn btn-gradient btn-glow" href="#projects">View Projects</a>
+            <a class="btn btn-outline-neon" href="#contact">Get In Touch</a>
+          </div>
+
+          <div class="mono-stats mt-4">
+            <div class="mono-pill">
+              <span class="mono-label">status</span>
+              <span class="mono-value">online</span>
+            </div>
+            <div class="mono-pill">
+              <span class="mono-label">stack</span>
+              <span class="mono-value">web • api • cloud</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-6">
+          <div class="hero-right">
+            <div class="avatar-wrap">
+              <div class="avatar-orb" aria-hidden="true"></div>
+
+              <div class="text-ring" aria-hidden="true">
+                <svg viewBox="0 0 200 200" width="220" height="220" class="ring-svg">
+                  <defs>
+                    <path id="circlePath" d="M 100,100 m -70,0 a 70,70 0 1,1 140,0 a 70,70 0 1,1 -140,0"></path>
+                  </defs>
+                  <text>
+                    <textPath href="#circlePath" startOffset="0%">Creative • Design • Development • Code • Creative • Design • Development • Code •</textPath>
+                  </text>
+                </svg>
+              </div>
+
+              <div class="hero-avatar" role="img" aria-label="Avatar illustration"></div>
+            </div>
+
+            <div class="hero-grid" aria-hidden="true">
+              <div class="grid-chip">UI</div>
+              <div class="grid-chip">API</div>
+              <div class="grid-chip">Cloud</div>
+              <div class="grid-chip">DX</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Stats / Highlights -->
+  <section class="section" aria-label="Highlights">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-12 col-sm-6 col-lg-3">
+          <div class="card-glass stat-card">
+            <div class="stat-icon"><i class="bi bi-code-slash"></i></div>
+            <div class="stat-num" data-counter="7">0</div>
+            <div class="stat-label">Years Coding</div>
+          </div>
+        </div>
+        <div class="col-12 col-sm-6 col-lg-3">
+          <div class="card-glass stat-card">
+            <div class="stat-icon"><i class="bi bi-kanban"></i></div>
+            <div class="stat-num" data-counter="52">0</div>
+            <div class="stat-label">Projects Completed</div>
+          </div>
+        </div>
+        <div class="col-12 col-sm-6 col-lg-3">
+          <div class="card-glass stat-card">
+            <div class="stat-icon"><i class="bi bi-emoji-smile"></i></div>
+            <div class="stat-num" data-counter="28">0</div>
+            <div class="stat-label">Happy Clients</div>
+          </div>
+        </div>
+        <div class="col-12 col-sm-6 col-lg-3">
+          <div class="card-glass stat-card">
+            <div class="stat-icon"><i class="bi bi-shield-check"></i></div>
+            <div class="stat-num"><span data-counter="98">0</span><span class="stat-suffix">%</span></div>
+            <div class="stat-label">Code Quality</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About / Profile -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="row align-items-start g-5">
+        <div class="col-lg-5">
+          <div class="section-kicker">About</div>
+          <h2 class="section-title">Hi, I’m <span class="text-gradient">Alex Stack</span></h2>
+          <p class="section-subtitle">
+            A full-stack developer focused on building fast, elegant digital products with a cyber-futuristic edge.
+            I care about performance, accessibility, and clean system design.
+          </p>
+
+          <div class="card-glass timeline">
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div>
+                <div class="timeline-title">2025 — Lead Developer</div>
+                <div class="timeline-text">Shipping scalable web apps and design systems.</div>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div>
+                <div class="timeline-title">2023 — Full-Stack Engineer</div>
+                <div class="timeline-text">APIs, authentication, dashboards, and microservices.</div>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div>
+                <div class="timeline-title">2021 — Frontend Specialist</div>
+                <div class="timeline-text">Responsive UI, animations, and UX improvements.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-7">
+          <div class="card-glass p-4 p-lg-5">
+            <div class="d-flex align-items-center justify-content-between flex-wrap gap-2">
+              <h3 class="mb-0">Skills</h3>
+              <div class="mono-mini">Updated: <span class="text-gradient">now()</span></div>
+            </div>
+
+            <div class="skills mt-4">
+              <div class="skill" data-skill="92">
+                <div class="skill-head"><span>HTML</span><span class="skill-val">92%</span></div>
+                <div class="skill-bar"><div class="skill-fill"></div></div>
+              </div>
+              <div class="skill" data-skill="90">
+                <div class="skill-head"><span>CSS</span><span class="skill-val">90%</span></div>
+                <div class="skill-bar"><div class="skill-fill"></div></div>
+              </div>
+              <div class="skill" data-skill="88">
+                <div class="skill-head"><span>JavaScript</span><span class="skill-val">88%</span></div>
+                <div class="skill-bar"><div class="skill-fill"></div></div>
+              </div>
+              <div class="skill" data-skill="84">
+                <div class="skill-head"><span>Node.js</span><span class="skill-val">84%</span></div>
+                <div class="skill-bar"><div class="skill-fill"></div></div>
+              </div>
+              <div class="skill" data-skill="78">
+                <div class="skill-head"><span>AWS</span><span class="skill-val">78%</span></div>
+                <div class="skill-bar"><div class="skill-fill"></div></div>
+              </div>
+              <div class="skill" data-skill="80">
+                <div class="skill-head"><span>MongoDB</span><span class="skill-val">80%</span></div>
+                <div class="skill-bar"><div class="skill-fill"></div></div>
+              </div>
+            </div>
+
+            <div class="d-flex flex-wrap gap-3 mt-4">
+              <a class="btn btn-outline-neon" href="#projects">Explore Work</a>
+              <a class="btn btn-gradient btn-glow" href="#contact">Let’s Build</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="section">
+    <div class="container">
+      <div class="row align-items-end g-4">
+        <div class="col-lg-7">
+          <div class="section-kicker">Services</div>
+          <h2 class="section-title">How I Can <span class="text-gradient">Help</span></h2>
+          <p class="section-subtitle">A streamlined build process from idea to production — with premium UI and reliable engineering.</p>
+        </div>
+        <div class="col-lg-5 text-lg-end">
+          <a class="btn btn-outline-neon" href="#contact">Request a Quote</a>
+        </div>
+      </div>
+
+      <div class="row g-4 mt-1">
+        <div class="col-md-6 col-lg-3">
+          <div class="card-glass service-card h-100">
+            <div class="service-icon"><i class="bi bi-window"></i></div>
+            <h3 class="service-title">Web Development</h3>
+            <p class="service-text">High-performance sites and apps with modern UI and clean architecture.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="card-glass service-card h-100">
+            <div class="service-icon"><i class="bi bi-diagram-3"></i></div>
+            <h3 class="service-title">Backend & APIs</h3>
+            <p class="service-text">Secure endpoints, auth, data modeling, integrations, and automation.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="card-glass service-card h-100">
+            <div class="service-icon"><i class="bi bi-bezier2"></i></div>
+            <h3 class="service-title">UI/UX Design</h3>
+            <p class="service-text">Design systems, wireframes, and pixel-perfect interfaces that convert.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="card-glass service-card h-100">
+            <div class="service-icon"><i class="bi bi-cloud"></i></div>
+            <h3 class="service-title">Cloud & DevOps</h3>
+            <p class="service-text">Deployments, observability, CI/CD pipelines, and scalable hosting.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Projects -->
+  <section id="projects" class="section">
+    <div class="container">
+      <div class="row align-items-end g-4">
+        <div class="col-lg-8">
+          <div class="section-kicker">Projects</div>
+          <h2 class="section-title">Featured <span class="text-gradient">Builds</span></h2>
+          <p class="section-subtitle">A few recent projects — each optimized for speed, clarity, and a premium experience.</p>
+        </div>
+        <div class="col-lg-4 text-lg-end">
+          <a class="btn btn-outline-neon" href="#">See All Projects</a>
+        </div>
+      </div>
+
+      <div class="row g-4 mt-1">
+        <div class="col-md-6 col-lg-4">
+          <div class="card-glass project-card h-100">
+            <div class="project-top">
+              <div class="project-icon"><i class="bi bi-stars"></i></div>
+              <div class="project-tags">
+                <span class="badge badge-tech">Bootstrap</span>
+                <span class="badge badge-tech">JS</span>
+                <span class="badge badge-tech">API</span>
+              </div>
+            </div>
+            <h3 class="project-title">Neon Dashboard</h3>
+            <p class="project-text">Admin UI with auth, charts, and a glassmorphism component system.</p>
+            <div class="d-flex gap-2 mt-auto pt-2">
+              <a class="btn btn-sm btn-gradient btn-glow" href="#">Live Demo</a>
+              <a class="btn btn-sm btn-outline-neon" href="#">Repository</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="card-glass project-card h-100">
+            <div class="project-top">
+              <div class="project-icon"><i class="bi bi-lightning"></i></div>
+              <div class="project-tags">
+                <span class="badge badge-tech">Node.js</span>
+                <span class="badge badge-tech">MongoDB</span>
+                <span class="badge badge-tech">JWT</span>
+              </div>
+            </div>
+            <h3 class="project-title">API Platform</h3>
+            <p class="project-text">Secure REST APIs, role-based access, rate limits, and audit logs.</p>
+            <div class="d-flex gap-2 mt-auto pt-2">
+              <a class="btn btn-sm btn-gradient btn-glow" href="#">Live Demo</a>
+              <a class="btn btn-sm btn-outline-neon" href="#">Repository</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="card-glass project-card h-100">
+            <div class="project-top">
+              <div class="project-icon"><i class="bi bi-globe"></i></div>
+              <div class="project-tags">
+                <span class="badge badge-tech">AWS</span>
+                <span class="badge badge-tech">CI/CD</span>
+                <span class="badge badge-tech">Observability</span>
+              </div>
+            </div>
+            <h3 class="project-title">Cloud Launch Kit</h3>
+            <p class="project-text">Infrastructure templates, deployment automation, and monitoring.</p>
+            <div class="d-flex gap-2 mt-auto pt-2">
+              <a class="btn btn-sm btn-gradient btn-glow" href="#">Live Demo</a>
+              <a class="btn btn-sm btn-outline-neon" href="#">Repository</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing -->
+  <section id="pricing" class="section">
+    <div class="container">
+      <div class="row align-items-end g-4">
+        <div class="col-lg-8">
+          <div class="section-kicker">Pricing</div>
+          <h2 class="section-title">Simple <span class="text-gradient">Plans</span></h2>
+          <p class="section-subtitle">Transparent pricing for launches, upgrades, and ongoing support.</p>
+        </div>
+      </div>
+
+      <div class="row g-4 mt-1">
+        <div class="col-lg-6">
+          <div class="card-glass price-card h-100">
+            <div class="price-head">
+              <h3 class="mb-0">Basic Plan</h3>
+              <div class="price">$499</div>
+              <div class="price-sub">Best for landing pages</div>
+            </div>
+            <ul class="price-list mt-3">
+              <li><i class="bi bi-check2"></i> 1-page premium layout</li>
+              <li><i class="bi bi-check2"></i> Responsive + optimized</li>
+              <li><i class="bi bi-check2"></i> Contact form setup</li>
+              <li><i class="bi bi-check2"></i> 7-day support</li>
+            </ul>
+            <a class="btn btn-outline-neon w-100 mt-3" href="#contact">Choose Basic</a>
+          </div>
+        </div>
+
+        <div class="col-lg-6">
+          <div class="card-glass price-card price-card-pro h-100">
+            <div class="price-head">
+              <h3 class="mb-0">Pro Plan</h3>
+              <div class="price">$1299</div>
+              <div class="price-sub">Best for products & agencies</div>
+            </div>
+            <ul class="price-list mt-3">
+              <li><i class="bi bi-check2"></i> Multi-section build</li>
+              <li><i class="bi bi-check2"></i> API integration</li>
+              <li><i class="bi bi-check2"></i> Performance audit</li>
+              <li><i class="bi bi-check2"></i> 30-day support</li>
+            </ul>
+            <a class="btn btn-gradient btn-glow w-100 mt-3" href="#contact">Choose Pro</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="section">
+    <div class="container">
+      <div class="row align-items-end g-4">
+        <div class="col-lg-8">
+          <div class="section-kicker">FAQ</div>
+          <h2 class="section-title">Questions, <span class="text-gradient">Answered</span></h2>
+          <p class="section-subtitle">Quick details about process, timeline, and handover.</p>
+        </div>
+      </div>
+
+      <div class="accordion accordion-neon mt-3" id="faqAccordion">
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="q1">
+            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#a1" aria-expanded="true" aria-controls="a1">
+              What do you need to start the project?
+            </button>
+          </h2>
+          <div id="a1" class="accordion-collapse collapse show" aria-labelledby="q1" data-bs-parent="#faqAccordion">
+            <div class="accordion-body">A brief, your brand references, and any existing assets. I’ll handle the rest with a clear plan.</div>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="q2">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#a2" aria-expanded="false" aria-controls="a2">
+              Do you offer maintenance and updates?
+            </button>
+          </h2>
+          <div id="a2" class="accordion-collapse collapse" aria-labelledby="q2" data-bs-parent="#faqAccordion">
+            <div class="accordion-body">Yes — from light updates to ongoing feature work, performance monitoring, and DevOps support.</div>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="q3">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#a3" aria-expanded="false" aria-controls="a3">
+              Can you integrate my backend or CMS?
+            </button>
+          </h2>
+          <div id="a3" class="accordion-collapse collapse" aria-labelledby="q3" data-bs-parent="#faqAccordion">
+            <div class="accordion-body">Absolutely — I can integrate REST/GraphQL APIs, headless CMS, and authentication providers.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section id="reviews" class="section">
+    <div class="container">
+      <div class="row align-items-end g-4">
+        <div class="col-lg-8">
+          <div class="section-kicker">Reviews</div>
+          <h2 class="section-title">Client <span class="text-gradient">Testimonials</span></h2>
+          <p class="section-subtitle">Auto-sliding highlights from past collaborations.</p>
+        </div>
+      </div>
+
+      <div class="row justify-content-center mt-2">
+        <div class="col-lg-8">
+          <div class="card-glass testimonial" id="testimonialCard">
+            <div class="testimonial-quote"><i class="bi bi-quote"></i></div>
+            <p class="testimonial-text" id="tText">Loading…</p>
+            <div class="testimonial-meta">
+              <div class="testimonial-avatar" aria-hidden="true"></div>
+              <div>
+                <div class="testimonial-name" id="tName">—</div>
+                <div class="testimonial-role" id="tRole">—</div>
+              </div>
+            </div>
+
+            <div class="testimonial-dots" id="tDots" aria-hidden="true"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Blog -->
+  <section id="blog" class="section">
+    <div class="container">
+      <div class="row align-items-end g-4">
+        <div class="col-lg-8">
+          <div class="section-kicker">Blog</div>
+          <h2 class="section-title">Notes & <span class="text-gradient">Insights</span></h2>
+          <p class="section-subtitle">Short posts about engineering decisions, UI polish, and shipping better products.</p>
+        </div>
+      </div>
+
+      <div class="row g-4 mt-1">
+        <div class="col-md-6 col-lg-4">
+          <article class="card-glass blog-card h-100">
+            <div class="blog-meta"><span class="badge badge-tech">UI</span><span class="blog-date">Dec 2025</span></div>
+            <h3 class="blog-title">Designing Premium Glass UI</h3>
+            <p class="blog-text">How to balance glow, contrast, blur, and accessibility in dark neon themes.</p>
+            <a class="blog-link" href="#">Read more <i class="bi bi-arrow-right"></i></a>
+          </article>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <article class="card-glass blog-card h-100">
+            <div class="blog-meta"><span class="badge badge-tech">Performance</span><span class="blog-date">Dec 2025</span></div>
+            <h3 class="blog-title">Shipping Fast Frontends</h3>
+            <p class="blog-text">Practical steps for reducing CLS, improving LCP, and keeping bundles lean.</p>
+            <a class="blog-link" href="#">Read more <i class="bi bi-arrow-right"></i></a>
+          </article>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <article class="card-glass blog-card h-100">
+            <div class="blog-meta"><span class="badge badge-tech">Cloud</span><span class="blog-date">Dec 2025</span></div>
+            <h3 class="blog-title">Deployments That Don’t Break</h3>
+            <p class="blog-text">Simple CI/CD patterns with rollbacks, checks, and environment safety.</p>
+            <a class="blog-link" href="#">Read more <i class="bi bi-arrow-right"></i></a>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section">
+    <div class="container">
+      <div class="row align-items-start g-4">
+        <div class="col-lg-5">
+          <div class="section-kicker">Contact</div>
+          <h2 class="section-title">Let’s Build <span class="text-gradient">Something</span></h2>
+          <p class="section-subtitle">Tell me about your project and I’ll respond with next steps and a clean estimate.</p>
+
+          <div class="card-glass contact-card">
+            <div class="contact-item">
+              <i class="bi bi-envelope"></i>
+              <div>
+                <div class="contact-label">Email</div>
+                <a class="contact-value" href="mailto:hello@stack.dev">hello@stack.dev</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <i class="bi bi-geo-alt"></i>
+              <div>
+                <div class="contact-label">Location</div>
+                <div class="contact-value">Remote • Worldwide</div>
+              </div>
+            </div>
+            <div class="contact-item">
+              <i class="bi bi-clock"></i>
+              <div>
+                <div class="contact-label">Availability</div>
+                <div class="contact-value">Mon–Fri, 10:00–18:00</div>
+              </div>
+            </div>
+
+            <div class="social mt-3">
+              <a class="social-link" href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+              <a class="social-link" href="#" aria-label="GitHub"><i class="bi bi-github"></i></a>
+              <a class="social-link" href="#" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-7">
+          <div class="card-glass p-4 p-lg-5">
+            <form id="contactForm">
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label class="form-label" for="name">Name</label>
+                  <input class="form-control form-control-neon" id="name" type="text" placeholder="Your name" required>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label" for="email">Email</label>
+                  <input class="form-control form-control-neon" id="email" type="email" placeholder="you@domain.com" required>
+                </div>
+                <div class="col-12">
+                  <label class="form-label" for="message">Message</label>
+                  <textarea class="form-control form-control-neon" id="message" rows="6" placeholder="Tell me what you want to build…" required></textarea>
+                </div>
+                <div class="col-12 d-flex flex-wrap align-items-center gap-3">
+                  <button class="btn btn-gradient btn-glow" type="submit">Send Message</button>
+                  <div class="form-hint" id="formHint">I’ll reply within 24–48 hours.</div>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="row g-4 align-items-center">
+        <div class="col-md-6">
+          <div class="footer-brand">STACK<span class="brand-dot">.</span>DEV</div>
+          <div class="footer-copy">© <span id="year"></span> Stack Dev. All rights reserved.</div>
+        </div>
+        <div class="col-md-6">
+          <div class="footer-links">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

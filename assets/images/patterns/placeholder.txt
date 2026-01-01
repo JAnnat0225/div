@@ -1,0 +1,1 @@
+Place pattern assets here (e.g. circuit overlays, geometric SVGs). The template currently uses a CSS-based grid pattern in assets/css/style.css.
